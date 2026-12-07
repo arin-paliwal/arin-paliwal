@@ -71,11 +71,11 @@
 <br>
 
 <!--SYNC:START-->
-<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync 2026-12-07 11:36 UTC</samp></sub>
+<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync 2026-12-07 11:38 UTC</samp></sub>
 <!--SYNC:END-->
 
 </div>
 
 <!--META:hours=1,876-->
 <!--META:langs=JavaScript:42.71:813,TypeScript:37.96:722,Python:8.58:163,HTML:1.77:33-->
-<!--META:synced=2026-12-07 11:36 UTC-->
+<!--META:synced=2026-12-07 11:38 UTC-->

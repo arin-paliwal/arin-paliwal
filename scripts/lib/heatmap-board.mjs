@@ -11,7 +11,7 @@ const STYLE = `
     .l2{fill:var(--h2)}
     .l3{fill:var(--h3)}
     .l4{fill:var(--h4)}
-    .best{fill:var(--h4);stroke:var(--ink);stroke-width:1.5}
+    .best{fill:#c8f04a;stroke:var(--ink);stroke-width:1.5}
     .wk{animation:pop .5s ease-out both}
     @keyframes pop{from{opacity:0}to{opacity:1}}
     @media (prefers-reduced-motion:reduce){.wk{animation:none}}`;
