@@ -1,17 +1,17 @@
 import { board, fmt } from "./board.mjs";
 
-const LEVELS = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
+const QUARTILES = [0.25, 0.5, 0.75];
 const CELL = 16;
 const GRID_TOP = 96;
 const WEEKS = 53;
 const STEP = (1104 - CELL) / (WEEKS - 1);
 const STYLE = `
     .l0{fill:var(--line)}
-    .l1{fill:var(--accent);opacity:.28}
-    .l2{fill:var(--accent);opacity:.5}
-    .l3{fill:var(--accent);opacity:.75}
-    .l4{fill:var(--accent)}
-    .best{fill:#c8f04a;stroke:var(--ink);stroke-width:1.5}
+    .l1{fill:var(--h1)}
+    .l2{fill:var(--h2)}
+    .l3{fill:var(--h3)}
+    .l4{fill:var(--h4)}
+    .best{fill:var(--h4);stroke:var(--ink);stroke-width:1.5}
     .wk{animation:pop .5s ease-out both}
     @keyframes pop{from{opacity:0}to{opacity:1}}
     @media (prefers-reduced-motion:reduce){.wk{animation:none}}`;
@@ -24,6 +24,10 @@ export function renderHeatmapBoard({ calendar }) {
   const days = weeks.flatMap((week) => week.contributionDays);
   const best = days.reduce((top, day) => (day.contributionCount > top.contributionCount ? day : top), days[0]);
   const activeDays = days.filter((day) => day.contributionCount > 0).length;
+
+  const activeCounts = days.map((day) => day.contributionCount).filter((count) => count > 0).sort((a, b) => a - b);
+  const thresholds = QUARTILES.map((q) => activeCounts[Math.floor(q * (activeCounts.length - 1))] ?? 0);
+  const levelOf = (count) => (count === 0 ? 0 : 1 + thresholds.filter((threshold) => count > threshold).length);
 
   let longestStreak = 0;
   let streak = 0;
@@ -39,7 +43,7 @@ export function renderHeatmapBoard({ calendar }) {
         .map((day) => {
           const y = round(GRID_TOP + day.weekday * STEP);
           const isBest = best.contributionCount > 0 && day.date === best.date;
-          const level = isBest ? "best" : `l${LEVELS[day.contributionLevel] ?? 0}`;
+          const level = isBest ? "best" : `l${levelOf(day.contributionCount)}`;
           return `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="4" class="${level}"/>`;
         })
         .join("");
