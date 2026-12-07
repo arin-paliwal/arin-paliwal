@@ -2,7 +2,7 @@ import { writeFileSync } from "node:fs";
 
 import { BOARD_GAP_PX, CONTENT_WIDTH_PX, HALF_WIDTH_BOARDS } from "../constants/layout.mjs";
 
-const OUTPUT_DIR = "assets/boards";
+const OUTPUT_DIR = "assets/canvas";
 const DARK_RULE = /@media \(prefers-color-scheme:dark\)\{(svg\{[^}]*\})\}/;
 const ROOT_SIZE = /^<svg([^>]*?) viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"/;
 
