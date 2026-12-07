@@ -2,7 +2,7 @@ name: Pin sticky notes
 
 on:
   issues:
-    types: [opened, edited, labeled, unlabeled, deleted]
+    types: [opened, edited, closed, reopened, labeled, unlabeled, deleted]
   workflow_dispatch:
 
 permissions:

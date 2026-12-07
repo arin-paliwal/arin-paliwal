@@ -21,7 +21,7 @@ const clean = (text) =>
     .trim()
     .slice(0, MAX_LENGTH);
 
-const issues = await fetch(`${API}/issues?state=all&per_page=100&sort=created&direction=asc`, { headers }).then((r) => r.json());
+const issues = await fetch(`${API}/issues?state=open&per_page=100&sort=created&direction=asc`, { headers }).then((r) => r.json());
 if (!Array.isArray(issues)) throw new Error(`could not list issues: ${JSON.stringify(issues).slice(0, 200)}`);
 
 const visitorNotes = issues
@@ -39,11 +39,6 @@ if (issueNumber && visitorNotes.some((note) => note.number === issueNumber)) {
     method: "POST",
     headers,
     body: JSON.stringify({ body: "Pinned to the board. Thanks for stopping by. It can take a few minutes to show up on the profile." }),
-  });
-  await fetch(`${API}/issues/${issueNumber}`, {
-    method: "PATCH",
-    headers,
-    body: JSON.stringify({ state: "closed", state_reason: "completed" }),
   });
 }
 
