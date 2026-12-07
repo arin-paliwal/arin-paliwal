@@ -55,12 +55,12 @@
   <rect x="1" y="1" width="1198" height="538" fill="url(#dots)" clip-path="url(#board)"/>
 
   <g transform="translate(24,24)">
-    <rect width="264" height="36" rx="10" class="panel"/>
+    <rect width="240" height="36" rx="10" class="panel"/>
     <rect x="12" y="10" width="7" height="7" rx="2" fill="#ffd84d"/>
     <rect x="21" y="10" width="7" height="7" rx="2" fill="#ff9fd0"/>
     <rect x="12" y="19" width="7" height="7" rx="2" fill="#c8f04a"/>
     <rect x="21" y="19" width="7" height="7" rx="2" class="accent"/>
-    <text x="40" y="22.500" class="mono" font-size="13"><tspan class="mute">arin-paliwal / </tspan><tspan class="ink" font-weight="600">readme.board</tspan></text>
+    <text x="40" y="22.500" class="mono" font-size="13"><tspan class="mute">arin-paliwal / </tspan><tspan class="ink" font-weight="600">readme.md</tspan></text>
   </g>
 
   <g>
@@ -138,7 +138,7 @@
   <g transform="translate(436,468)">
     <rect width="328" height="48" rx="14" class="panel" filter="url(#float)"/>
     <rect x="6" y="6" width="36" height="36" rx="9" class="accent"/>
-    <path transform="translate(18,16)" class="on" d="M0 0V15.500L4.400 11.600H10.800Z"/>
+    <path transform="translate(19.4,15.3)" class="on" d="M0 0V15.500L4.400 11.600H10.800Z"/>
     <path transform="translate(64,24)" class="icon" d="M-7 -3.500H7M-7 3.500H7M-3.500 -7V7M3.500 -7V7"/>
     <path transform="translate(104,24)" class="icon" d="M-7 7L-6 2.500L3.500 -7L7 -3.500L-2.500 6ZM1 -4.500L4.500 -1"/>
     <path transform="translate(144,24)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" fill="#ffd84d" d="M-7 -7H7V2L2 7H-7Z"/>
