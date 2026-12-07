@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 355" width="1200" height="355" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 377.7" width="1200" height="377.7" role="img" aria-labelledby="title desc">
   <title id="title">A year on the board</title>
-  <desc id="desc">2,229 contributions in the last year. 333 active days · longest streak 131 days · best day 87 on Nov 22.</desc>
+  <desc id="desc">2,234 contributions in the last year. 333 active days · longest streak 131 days · best day 87 on Nov 22.</desc>
   <style>
     svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff;--h1:#e2dcfd;--h2:#c4b9fb;--h3:#978af6;--h4:#5a4ff3}
     
@@ -33,7 +33,7 @@
   <rect x="1" y="1" width="1198" height="353" fill="url(#dots)" clip-path="url(#board)"/>
   <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
   <text x="66" y="57" class="mono mute" font-size="13">04 / a year on the board</text>
-  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">2,229 contributions · last 12 months</text>
+  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">2,234 contributions · last 12 months</text>
   <g class="wk" style="animation-delay:0ms"><rect x="48" y="96" width="16" height="16" rx="4" class="l1"/><rect x="48" y="116.92" width="16" height="16" rx="4" class="l1"/><rect x="48" y="137.85" width="16" height="16" rx="4" class="l1"/><rect x="48" y="158.77" width="16" height="16" rx="4" class="l1"/><rect x="48" y="179.69" width="16" height="16" rx="4" class="l1"/><rect x="48" y="200.62" width="16" height="16" rx="4" class="l1"/><rect x="48" y="221.54" width="16" height="16" rx="4" class="l1"/></g>
   <g class="wk" style="animation-delay:12ms"><rect x="68.92" y="96" width="16" height="16" rx="4" class="l1"/><rect x="68.92" y="116.92" width="16" height="16" rx="4" class="l1"/><rect x="68.92" y="137.85" width="16" height="16" rx="4" class="l1"/><rect x="68.92" y="158.77" width="16" height="16" rx="4" class="l1"/><rect x="68.92" y="179.69" width="16" height="16" rx="4" class="l1"/><rect x="68.92" y="200.62" width="16" height="16" rx="4" class="l3"/><rect x="68.92" y="221.54" width="16" height="16" rx="4" class="l4"/></g>
   <g class="wk" style="animation-delay:24ms"><rect x="89.85" y="96" width="16" height="16" rx="4" class="l1"/><rect x="89.85" y="116.92" width="16" height="16" rx="4" class="l1"/><rect x="89.85" y="137.85" width="16" height="16" rx="4" class="l1"/><rect x="89.85" y="158.77" width="16" height="16" rx="4" class="l1"/><rect x="89.85" y="179.69" width="16" height="16" rx="4" class="l4"/><rect x="89.85" y="200.62" width="16" height="16" rx="4" class="l2"/><rect x="89.85" y="221.54" width="16" height="16" rx="4" class="l1"/></g>
