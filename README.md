@@ -57,25 +57,16 @@
 
 <div align="center">
 
+<a href="https://github.com/arin-paliwal/arin-paliwal/issues/new?title=sticky%3A%20&body=Write%20your%20note%20in%20the%20title%20after%20%22sticky%3A%22.%20Keep%20it%20under%2040%20characters%2C%20then%20submit.%20It%20gets%20pinned%20to%20the%20board%20in%20a%20few%20minutes.">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/boards/notes-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/boards/notes-light.svg">
-<img src="assets/boards/notes-light.svg" width="100%" alt="Sticky notes. Full stack engineer, end to end. I make the web feel expensive. Details people never notice but always feel. Open to work and projects.">
+<img src="assets/boards/notes-light.svg" width="100%" alt="Sticky notes. Full stack engineer, end to end. I make the web feel expensive. Click to leave your own note.">
 </picture>
-
-<br>
-<br>
-
-<sub><samp><a href="https://arinpaliwal.in">portfolio ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/arinpaliwal">linkedin ↗</a> &nbsp;·&nbsp; <a href="https://twitter.com/arin_paliwal">x / twitter ↗</a> &nbsp;·&nbsp; <a href="mailto:paliwalarin09@gmail.com">email ↗</a></samp></sub>
-
-<br>
-
-<!--SYNC:START-->
-<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync 2026-12-07 11:38 UTC</samp></sub>
-<!--SYNC:END-->
+</a>
 
 </div>
 
 <!--META:hours=1,876-->
 <!--META:langs=JavaScript:42.71:813,TypeScript:37.96:722,Python:8.58:163,HTML:1.77:33-->
-<!--META:synced=2026-12-07 11:38 UTC-->
+<!--META:synced=2026-12-07 11:39 UTC-->

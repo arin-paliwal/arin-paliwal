@@ -96,7 +96,6 @@ writeThemed("stats", renderStatsBoard({ stats, labels, values, languages, synced
 writeThemed("heatmap", renderHeatmapBoard({ calendar }));
 
 setMeta("synced", synced);
-setBlock("SYNC", `<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync ${synced}</samp></sub>`);
 
 writeFileSync(README, readme);
 console.log("readme updated", { contrib, prs, hours, months: months.length, languages: languages?.length ?? "kept" });

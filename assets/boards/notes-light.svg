@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-labelledby="title desc">
   <title id="title">Sticky notes</title>
-  <desc id="desc">ROLE: full stack engineer, end to end. VIBE: i make the web feel expensive. OBSESSION: details people never notice but always feel. STATUS: open to work &amp; projects. let's talk.</desc>
+  <desc id="desc">ROLE: full stack engineer, end to end. VIBE: i make the web feel expensive. @arin-paliwal: Good Bro, Keep it up Click to leave yours.</desc>
   <style>
     svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff;--h1:#e2dcfd;--h2:#c4b9fb;--h3:#978af6;--h4:#5a4ff3}
     
@@ -15,6 +15,7 @@
     .tape{fill:var(--tape);opacity:.62;stroke:#151515;stroke-opacity:.1}
     .tag{font-size:11px;font-weight:600;letter-spacing:1px;fill:#151515;opacity:.5}
     .words{font-size:19px;font-weight:800;letter-spacing:-.3px;fill:#151515}
+    .slot{fill:none;stroke:var(--dot);stroke-width:1.5;stroke-dasharray:4 6;stroke-linecap:round}
     .sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 6s ease-in-out infinite}
     @keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
     @media (prefers-reduced-motion:reduce){.sway{animation:none}}
@@ -35,7 +36,7 @@
   <rect x="1" y="1" width="1198" height="274" fill="url(#dots)" clip-path="url(#board)"/>
   <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
   <text x="66" y="57" class="mono mute" font-size="13">06 / sticky notes</text>
-  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">4 notes pinned</text>
+  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">3 pinned · click to leave yours</text>
   <g transform="rotate(-1.2 177 162)">
     <g class="sway" style="animation-delay:0s">
       <g filter="url(#stick)">
@@ -65,19 +66,10 @@
         <path d="M870 208L850 228V208Z" class="fold"/>
       </g>
       <rect x="711" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(1.6 741 96)"/>
-      <text x="632" y="134" class="mono tag">OBSESSION</text>
-      <text class="sans words"><tspan x="632" y="166">details people never</tspan><tspan x="632" y="191">notice but always</tspan><tspan x="632" y="216">feel.</tspan></text>
+      <text x="632" y="134" class="mono tag">@arin-paliwal</text>
+      <text class="sans words"><tspan x="632" y="166">Good Bro, Keep it up</tspan></text>
     </g>
   </g>
-  <g transform="rotate(1.4 1023 162)">
-    <g class="sway" style="animation-delay:-4.5s">
-      <g filter="url(#stick)">
-        <path d="M894 96H1152V208L1132 228H894Z" fill="#ff9fd0"/>
-        <path d="M1152 208L1132 228V208Z" class="fold"/>
-      </g>
-      <rect x="993" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(-2.8 1023 96)"/>
-      <text x="914" y="134" class="mono tag">STATUS</text>
-      <text class="sans words"><tspan x="914" y="166">open to work &amp;</tspan><tspan x="914" y="191">projects. let's</tspan><tspan x="914" y="216">talk.</tspan></text>
-    </g>
-  </g>
+  <rect x="894.75" y="96.75" width="256.5" height="130.5" rx="6" class="slot"/>
+  <text x="1023" y="166" text-anchor="middle" class="mono mute" font-size="12">+ your note here</text>
 </svg>
