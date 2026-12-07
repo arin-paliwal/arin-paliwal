@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 148" width="594" height="148" role="img" aria-labelledby="title desc">
+  <title id="title">LinkedIn</title>
+  <desc id="desc">Open the LinkedIn profile in/arinpaliwal</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff}
+    @media (prefers-color-scheme:dark){svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10}}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .accent{fill:var(--accent)}
+    .note{fill:#151515}
+    .go{fill:none;stroke:var(--bg);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation:go 1.8s .9s ease-in-out infinite}
+    .ring{fill:none;stroke:var(--ink);stroke-width:1.5;transform-box:fill-box;transform-origin:center;animation:ring 1.8s .9s ease-out infinite}
+    .squiggle{fill:none;stroke:var(--accent);stroke-width:2.5;stroke-linecap:round}
+    @keyframes go{0%,100%{transform:translate(0,0)}50%{transform:translate(2.5px,-2.5px)}}
+    @keyframes ring{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.35);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.go,.ring{animation:none}.ring{opacity:0}}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="592" height="146" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="592" height="146" rx="24" class="bg"/>
+  <rect x="1" y="1" width="592" height="146" fill="url(#dots)" clip-path="url(#board)"/>
+
+  <rect x="32" y="32" width="9" height="9" rx="2.5" class="accent"/>
+  <text x="50" y="41" class="mono mute" font-size="13">linkedin</text>
+
+  <text x="32" y="96" class="sans ink" font-size="36" font-weight="800" letter-spacing="-1.2">in/arinpaliwal</text>
+  <path class="squiggle" d="M33 112c12-6 22 6 34 0s22-6 34 0 22 6 34 0 22-6 34 0 22 6 34 0 22-6 34 0"/>
+
+  <g transform="rotate(3 424 46)">
+    <rect x="376" y="32" width="96" height="28" rx="14" fill="#ff9fd0"/>
+    <text x="424" y="50.500" text-anchor="middle" class="mono note" font-size="12" font-weight="600">let's talk</text>
+  </g>
+
+  <circle cx="530" cy="74" r="30" class="ring"/>
+  <circle cx="530" cy="74" r="30" class="ink"/>
+  <g transform="translate(530,74)"><path class="go" d="M-9 9L9 -9M-3 -9H9V3"/></g>
+</svg>

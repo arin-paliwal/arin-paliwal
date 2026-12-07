@@ -9,6 +9,12 @@
 <br>
 <br>
 
+<a href="https://arinpaliwal.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-portfolio-light.svg"><img src="assets/boards/link-portfolio-light.svg" width="49.5%" alt="Portfolio. arinpaliwal.in"></picture></a>
+<a href="https://linkedin.com/in/arinpaliwal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-linkedin-light.svg"><img src="assets/boards/link-linkedin-light.svg" width="49.5%" alt="LinkedIn. in/arinpaliwal"></picture></a>
+
+<br>
+<br>
+
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/boards/about-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/boards/about-light.svg">
@@ -69,4 +75,4 @@
 
 <!--META:hours=1,876-->
 <!--META:langs=JavaScript:42.71:813,TypeScript:37.96:722,Python:8.58:163,HTML:1.77:33-->
-<!--META:synced=2026-12-07 11:39 UTC-->
+<!--META:synced=2026-12-07 11:42 UTC-->

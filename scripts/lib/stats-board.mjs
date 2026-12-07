@@ -1,6 +1,6 @@
 import { board, escapeXml, fmt } from "./board.mjs";
 
-const TILE_COLUMNS = [48, 224, 400, 624, 888];
+const TILE_COLUMNS = [48, 269, 490, 710, 931];
 const LANG_COLORS = ["#6f63ff", "#c8f04a", "#ff9fd0", "#ffd84d", "#7cc8ff"];
 const STYLE = `
     .bar{fill:var(--ink)}
@@ -30,15 +30,15 @@ export function renderStatsBoard({ stats, labels, values, languages, synced }) {
   const peakIndex = values.indexOf(Math.max(...values));
   const bars = values
     .map((value, i) => {
-      const x = 48 + i * 45;
+      const x = 48 + i * 52;
       const height = Math.max(4, Math.round((value / peak) * 120));
       const y = 388 - height;
       const isPeak = i === peakIndex;
       const valueClass = isPeak ? `class="mono ink" font-size="11" font-weight="700"` : `class="mono mute" font-size="11"`;
       return [
-        `  <rect x="${x}" y="${y}" width="32" height="${height}" rx="${Math.min(6, height / 2)}" class="${isPeak ? "peak" : "bar"} grow" style="animation-delay:${i * 40}ms"/>`,
-        `  <text x="${x + 16}" y="${y - 8}" text-anchor="middle" ${valueClass}>${value}</text>`,
-        `  <text x="${x + 16}" y="410" text-anchor="middle" class="mono mute" font-size="11">${escapeXml(labels[i])}</text>`,
+        `  <rect x="${x}" y="${y}" width="36" height="${height}" rx="${Math.min(6, height / 2)}" class="${isPeak ? "peak" : "bar"} grow" style="animation-delay:${i * 40}ms"/>`,
+        `  <text x="${x + 18}" y="${y - 8}" text-anchor="middle" ${valueClass}>${value}</text>`,
+        `  <text x="${x + 18}" y="410" text-anchor="middle" class="mono mute" font-size="11">${escapeXml(labels[i])}</text>`,
       ].join("\n");
     })
     .join("\n");
@@ -49,12 +49,12 @@ export function renderStatsBoard({ stats, labels, values, languages, synced }) {
   const langRows = rows
     .map((lang, i) => {
       const y = 252 + i * rowStep;
-      const width = Math.max(6, Math.round((lang.percent / maxPercent) * 528));
+      const width = Math.max(6, Math.round((lang.percent / maxPercent) * 442));
       return [
-        `  <text x="624" y="${y}" class="sans ink" font-size="15" font-weight="600">${escapeXml(lang.name)}</text>`,
+        `  <text x="710" y="${y}" class="sans ink" font-size="15" font-weight="600">${escapeXml(lang.name)}</text>`,
         `  <text x="1152" y="${y}" text-anchor="end" class="mono mute" font-size="12">${lang.percent.toFixed(1)}% · ${fmt(lang.hours)} hrs</text>`,
-        `  <rect x="624" y="${y + 9}" width="528" height="6" rx="3" class="track"/>`,
-        `  <rect x="624" y="${y + 9}" width="${width}" height="6" rx="3" fill="${LANG_COLORS[i % LANG_COLORS.length]}" class="slide" style="animation-delay:${i * 80}ms"/>`,
+        `  <rect x="710" y="${y + 9}" width="442" height="6" rx="3" class="track"/>`,
+        `  <rect x="710" y="${y + 9}" width="${width}" height="6" rx="3" fill="${LANG_COLORS[i % LANG_COLORS.length]}" class="slide" style="animation-delay:${i * 80}ms"/>`,
       ].join("\n");
     })
     .join("\n");
@@ -75,9 +75,9 @@ export function renderStatsBoard({ stats, labels, values, languages, synced }) {
     body: [
       tiles,
       `  <text x="48" y="214" class="mono mute" font-size="12">contributions per month</text>`,
-      `  <line x1="48" y1="388.5" x2="575" y2="388.5" class="axis"/>`,
+      `  <line x1="48" y1="388.5" x2="656" y2="388.5" class="axis"/>`,
       bars,
-      `  <text x="624" y="214" class="mono mute" font-size="12">where the hours go</text>`,
+      `  <text x="710" y="214" class="mono mute" font-size="12">where the hours go</text>`,
       langRows,
     ].join("\n"),
   });
