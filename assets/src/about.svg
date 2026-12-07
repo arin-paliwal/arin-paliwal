@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 432" width="1200" height="432" role="img" aria-labelledby="title desc">
+  <title id="title">About Arin</title>
+  <desc id="desc">I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff}
+    @media (prefers-color-scheme:dark){svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10;--tape:#e9e9ee}}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .accent{fill:var(--accent)}
+    .note{fill:#151515}
+    .fold{fill:#000;opacity:.14}
+    .tape{fill:var(--tape);opacity:.62;stroke:#151515;stroke-opacity:.1}
+    .tag{font-size:11px;font-weight:600;letter-spacing:1px;fill:#151515;opacity:.5}
+    .body{font-size:21px;font-weight:800;letter-spacing:-.4px;fill:#151515}
+    .pen{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 6s ease-in-out infinite}
+    .s2{animation-delay:-1.5s}
+    .s3{animation-delay:-3s}
+    .s4{animation-delay:-4.5s}
+    @keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
+    @media (prefers-reduced-motion:reduce){.sway{animation:none}}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="1198" height="430" rx="28"/>
+    </clipPath>
+    <filter id="stick" x="-30%" y="-30%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000" flood-opacity=".12"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="430" rx="28" class="bg"/>
+  <rect x="1" y="1" width="1198" height="430" fill="url(#dots)" clip-path="url(#board)"/>
+
+  <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
+  <text x="66" y="57" class="mono mute" font-size="13">01 / about</text>
+
+  <text x="48" y="134" class="sans ink" font-size="52" font-weight="800" letter-spacing="-1.8">I obsess over</text>
+  <rect x="38" y="152" width="304" height="62" rx="10" fill="#c8f04a" transform="rotate(-1.2 190 183)"/>
+  <text x="48" y="199" class="sans note" font-size="52" font-weight="800" letter-spacing="-1.8">the last 5%.</text>
+
+  <text class="sans mute" font-size="19">
+    <tspan x="48" y="262">The spacing, the motion, the empty states.</tspan>
+    <tspan x="48" y="290">That's where good becomes great.</tspan>
+  </text>
+
+  <text x="48" y="380" class="mono mute" font-size="13"><tspan class="ink" font-weight="600">days</tspan>  web platforms at scale    <tspan class="ink" font-weight="600">nights</tspan>  ideas of my own</text>
+
+  <path class="pen" d="M392 178C452 138 560 122 636 146"/>
+  <path class="pen" d="M628.900 137.600L636 146L625.300 148.800"/>
+
+  <g transform="rotate(-1.5 780 162)">
+    <g class="sway">
+      <g filter="url(#stick)">
+        <path d="M664 96H896V208L876 228H664Z" fill="#ffd84d"/>
+        <path d="M896 208L876 228V208Z" class="fold"/>
+      </g>
+      <rect x="750" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(3 780 96)"/>
+      <text x="684" y="134" class="mono tag">NOW</text>
+      <text class="sans body">
+        <tspan x="684" y="170">frontend platforms</tspan>
+        <tspan x="684" y="198">at Simpplr</tspan>
+      </text>
+    </g>
+  </g>
+
+  <g transform="rotate(1.5 1036 162)">
+    <g class="sway s2">
+      <g filter="url(#stick)">
+        <path d="M920 96H1152V208L1132 228H920Z" fill="#9ff0c0"/>
+        <path d="M1152 208L1132 228V208Z" class="fold"/>
+      </g>
+      <rect x="1006" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(-3 1036 96)"/>
+      <text x="940" y="134" class="mono tag">BUILDING</text>
+      <text class="sans body">
+        <tspan x="940" y="170">web products,</tspan>
+        <tspan x="940" y="198">SDKs &amp; dev tools</tspan>
+      </text>
+    </g>
+  </g>
+
+  <g transform="rotate(1.2 780 318)">
+    <g class="sway s3">
+      <g filter="url(#stick)">
+        <path d="M664 252H896V364L876 384H664Z" fill="#c9bfff"/>
+        <path d="M896 364L876 384V364Z" class="fold"/>
+      </g>
+      <rect x="750" y="242" width="60" height="20" rx="2" class="tape" transform="rotate(-2 780 252)"/>
+      <text x="684" y="290" class="mono tag">LEARNING</text>
+      <text class="sans body">
+        <tspan x="684" y="326">AI agents &amp;</tspan>
+        <tspan x="684" y="354">design engineering</tspan>
+      </text>
+    </g>
+  </g>
+
+  <g transform="rotate(-1.2 1036 318)">
+    <g class="sway s4">
+      <g filter="url(#stick)">
+        <path d="M920 252H1152V364L1132 384H920Z" fill="#ff9fd0"/>
+        <path d="M1152 364L1132 384V364Z" class="fold"/>
+      </g>
+      <rect x="1006" y="242" width="60" height="20" rx="2" class="tape" transform="rotate(2 1036 252)"/>
+      <text x="940" y="290" class="mono tag">VALUES</text>
+      <text class="sans body">
+        <tspan x="940" y="326">less,</tspan>
+        <tspan x="940" y="354">but better.</tspan>
+      </text>
+    </g>
+  </g>
+</svg>

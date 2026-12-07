@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352" role="img" aria-labelledby="title desc">
+  <title id="title">How I ship</title>
+  <desc id="desc">Idea, prototype fast, check if it feels right. If not yet, obsess over the last 5%. If yes, ship, then listen and learn, and repeat.</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff}
+    
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .accent{fill:var(--accent)}
+    .node{fill:var(--panel);stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+    .note{fill:#151515}
+    .n{font-size:16px;font-weight:600;text-anchor:middle;fill:var(--ink)}
+    .pen{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .soft{fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .loop{stroke-dasharray:1 8;animation:march 1.4s linear infinite}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
+    @keyframes march{to{stroke-dashoffset:-18}}
+    @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+    @media (prefers-reduced-motion:reduce){.loop,.pulse{animation:none}}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="1198" height="350" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="350" rx="28" class="bg"/>
+  <rect x="1" y="1" width="1198" height="350" fill="url(#dots)" clip-path="url(#board)"/>
+
+  <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
+  <text x="66" y="57" class="mono mute" font-size="13">05 / how i ship</text>
+
+  <path class="soft loop" d="M1056 248C1056 300 960 292 600 292C240 292 104 300 104 250"/>
+  <path class="soft" d="M97 257L104 248L111 257"/>
+  <rect x="566" y="281" width="68" height="22" rx="11" class="bg"/>
+  <text x="600" y="296" text-anchor="middle" class="mono mute" font-size="11">repeat</text>
+
+  <path class="pen" d="M600 148C600 96 334 96 334 176"/>
+  <path class="pen" d="M327 169L334 178L341 169"/>
+  <g transform="rotate(-2 467 112)">
+    <rect x="367" y="96" width="200" height="32" rx="16" fill="#ff9fd0"/>
+    <text x="467" y="116.500" text-anchor="middle" class="mono note" font-size="12" font-weight="600">not yet → the last 5%</text>
+  </g>
+
+  <path class="pen" d="M172 212H226M218 205L227 212L218 219"/>
+  <path class="pen" d="M442 212H496M488 205L497 212L488 219"/>
+  <path class="pen" d="M704 212H758M750 205L759 212L750 219"/>
+  <path class="pen" d="M894 212H948M940 205L949 212L940 219"/>
+  <text x="731" y="200" text-anchor="middle" class="mono mute" font-size="11">yes</text>
+
+  <g class="sans">
+    <rect x="48" y="188" width="112" height="48" rx="24" class="node"/>
+    <text x="104" y="217.500" class="n">idea</text>
+
+    <rect x="238" y="188" width="192" height="48" rx="12" class="node"/>
+    <text x="334" y="217.500" class="n">prototype fast</text>
+
+    <path class="node" d="M508 212L600 158L692 212L600 266Z"/>
+    <text x="600" y="217" class="n" style="font-size:15px">feels right?</text>
+
+    <g class="pulse">
+      <rect x="770" y="188" width="112" height="48" rx="24" fill="#c8f04a" stroke="#151515" stroke-width="1.5"/>
+      <text x="826" y="217.500" class="n" style="fill:#151515;font-weight:800">ship</text>
+    </g>
+
+    <rect x="960" y="188" width="192" height="48" rx="12" class="node"/>
+    <text x="1056" y="217.500" class="n">listen · learn</text>
+  </g>
+</svg>

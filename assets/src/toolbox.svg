@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 408" width="1200" height="408" role="img" aria-labelledby="title desc">
+  <title id="title">Toolbox</title>
+  <desc id="desc">Languages: TypeScript, JavaScript, Python, SQL. Frontend: React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion. Backend: Node.js, Express, Django, Flask. Data: PostgreSQL, MongoDB, Supabase. Design: Figma, design systems, typography, motion. Tooling: Git, pnpm, Vite, Vercel, Postman.</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff}
+    @media (prefers-color-scheme:dark){svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10}}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .accent{fill:var(--accent)}
+    .frame{fill:var(--panel);stroke:var(--line)}
+    .chip{fill:var(--bg);stroke:var(--line)}
+    .hot{fill:#c8f04a}
+    .t{font-size:13px;text-anchor:middle;fill:var(--ink)}
+    .th{font-size:13px;text-anchor:middle;fill:#151515;font-weight:600}
+    .l{font-size:12px;fill:var(--mute)}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="1198" height="406" rx="28"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="406" rx="28" class="bg"/>
+  <rect x="1" y="1" width="1198" height="406" fill="url(#dots)" clip-path="url(#board)"/>
+
+  <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
+  <text x="66" y="57" class="mono mute" font-size="13">02 / toolbox</text>
+  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">6 frames · 26 layers</text>
+
+  <g class="mono">
+    <rect x="48" y="97" width="8" height="8" rx="2" fill="#c8f04a"/>
+    <text x="64" y="105" class="l">languages</text>
+    <rect x="48" y="116" width="352" height="100" rx="14" class="frame"/>
+    <rect x="64" y="132" width="102" height="30" rx="15" class="hot"/>
+    <text x="115" y="151.500" class="th">TypeScript</text>
+    <rect x="174" y="132" width="102" height="30" rx="15" class="chip"/>
+    <text x="225" y="151.500" class="t">JavaScript</text>
+    <rect x="284" y="132" width="71" height="30" rx="15" class="chip"/>
+    <text x="319.500" y="151.500" class="t">Python</text>
+    <rect x="64" y="170" width="47" height="30" rx="15" class="chip"/>
+    <text x="87.500" y="189.500" class="t">SQL</text>
+
+    <rect x="424" y="97" width="8" height="8" rx="2" fill="#ff9fd0"/>
+    <text x="440" y="105" class="l">frontend</text>
+    <rect x="424" y="116" width="352" height="100" rx="14" class="frame"/>
+    <rect x="440" y="132" width="63" height="30" rx="15" class="chip"/>
+    <text x="471.500" y="151.500" class="t">React</text>
+    <rect x="511" y="132" width="79" height="30" rx="15" class="chip"/>
+    <text x="550.500" y="151.500" class="t">Next.js</text>
+    <rect x="598" y="132" width="63" height="30" rx="15" class="chip"/>
+    <text x="629.500" y="151.500" class="t">Redux</text>
+    <rect x="669" y="132" width="79" height="30" rx="15" class="chip"/>
+    <text x="708.500" y="151.500" class="t">Zustand</text>
+    <rect x="440" y="170" width="118" height="30" rx="15" class="chip"/>
+    <text x="499" y="189.500" class="t">Tailwind CSS</text>
+    <rect x="566" y="170" width="125" height="30" rx="15" class="chip"/>
+    <text x="628.500" y="189.500" class="t">Framer Motion</text>
+
+    <rect x="800" y="97" width="8" height="8" rx="2" fill="#ffd84d"/>
+    <text x="816" y="105" class="l">backend</text>
+    <rect x="800" y="116" width="352" height="100" rx="14" class="frame"/>
+    <rect x="816" y="132" width="79" height="30" rx="15" class="chip"/>
+    <text x="855.500" y="151.500" class="t">Node.js</text>
+    <rect x="903" y="132" width="79" height="30" rx="15" class="chip"/>
+    <text x="942.500" y="151.500" class="t">Express</text>
+    <rect x="990" y="132" width="71" height="30" rx="15" class="chip"/>
+    <text x="1025.500" y="151.500" class="t">Django</text>
+    <rect x="816" y="170" width="63" height="30" rx="15" class="chip"/>
+    <text x="847.500" y="189.500" class="t">Flask</text>
+
+    <rect x="48" y="241" width="8" height="8" rx="2" fill="#9ff0c0"/>
+    <text x="64" y="249" class="l">data</text>
+    <rect x="48" y="260" width="352" height="100" rx="14" class="frame"/>
+    <rect x="64" y="276" width="102" height="30" rx="15" class="chip"/>
+    <text x="115" y="295.500" class="t">PostgreSQL</text>
+    <rect x="174" y="276" width="79" height="30" rx="15" class="chip"/>
+    <text x="213.500" y="295.500" class="t">MongoDB</text>
+    <rect x="64" y="314" width="86" height="30" rx="15" class="chip"/>
+    <text x="107" y="333.500" class="t">Supabase</text>
+
+    <rect x="424" y="241" width="8" height="8" rx="2" fill="#c9bfff"/>
+    <text x="440" y="249" class="l">design</text>
+    <rect x="424" y="260" width="352" height="100" rx="14" class="frame"/>
+    <rect x="440" y="276" width="63" height="30" rx="15" class="chip"/>
+    <text x="471.500" y="295.500" class="t">Figma</text>
+    <rect x="511" y="276" width="133" height="30" rx="15" class="chip"/>
+    <text x="577.500" y="295.500" class="t">design systems</text>
+    <rect x="652" y="276" width="102" height="30" rx="15" class="chip"/>
+    <text x="703" y="295.500" class="t">typography</text>
+    <rect x="440" y="314" width="71" height="30" rx="15" class="chip"/>
+    <text x="475.500" y="333.500" class="t">motion</text>
+
+    <rect x="800" y="241" width="8" height="8" rx="2" fill="#7cc8ff"/>
+    <text x="816" y="249" class="l">tooling</text>
+    <rect x="800" y="260" width="352" height="100" rx="14" class="frame"/>
+    <rect x="816" y="276" width="47" height="30" rx="15" class="chip"/>
+    <text x="839.500" y="295.500" class="t">Git</text>
+    <rect x="871" y="276" width="55" height="30" rx="15" class="chip"/>
+    <text x="898.500" y="295.500" class="t">pnpm</text>
+    <rect x="934" y="276" width="55" height="30" rx="15" class="chip"/>
+    <text x="961.500" y="295.500" class="t">Vite</text>
+    <rect x="997" y="276" width="71" height="30" rx="15" class="chip"/>
+    <text x="1032.500" y="295.500" class="t">Vercel</text>
+    <rect x="816" y="314" width="79" height="30" rx="15" class="chip"/>
+    <text x="855.500" y="333.500" class="t">Postman</text>
+  </g>
+</svg>

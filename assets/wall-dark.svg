@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">The wall</title>
+  <desc id="desc">Notes left by visitors. arin-paliwal: be the first to leave a note.</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff}
+    svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10;--tape:#e9e9ee}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .accent{fill:var(--accent)}
+    .note{fill:#151515}
+    .fold{fill:#000;opacity:.14}
+    .tape{fill:var(--tape);opacity:.62;stroke:#151515;stroke-opacity:.1}
+    .words{font-size:17px;font-weight:700;letter-spacing:-.2px;fill:#151515}
+    .by{font-size:11px;fill:#151515;opacity:.5}
+    .slot{fill:none;stroke:var(--dot);stroke-width:1.5;stroke-dasharray:4 6;stroke-linecap:round}
+    .sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 6s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
+    @media (prefers-reduced-motion:reduce){.sway{animation:none}}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="1198" height="274" rx="28"/>
+    </clipPath>
+    <filter id="stick" x="-30%" y="-30%" width="160%" height="190%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000" flood-opacity=".12"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="1198" height="274" rx="28" class="bg"/>
+  <rect x="1" y="1" width="1198" height="274" fill="url(#dots)" clip-path="url(#board)"/>
+  <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
+  <text x="66" y="57" class="mono mute" font-size="13">07 / the wall</text>
+  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">1 note pinned · click to leave yours</text>
+  <g transform="rotate(-1.2 177 162)">
+    <g class="sway" style="animation-delay:0s">
+      <g filter="url(#stick)">
+        <path d="M48 96H306V208L286 228H48Z" fill="#ffd84d"/>
+        <path d="M306 208L286 228V208Z" class="fold"/>
+      </g>
+      <rect x="147" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(2.4 177 96)"/>
+      <text class="sans words"><tspan x="68" y="146">be the first to leave</tspan><tspan x="68" y="168">a note.</tspan></text>
+      <text x="68" y="214" class="mono by">@arin-paliwal</text>
+    </g>
+  </g>
+  <rect x="330.75" y="96.75" width="256.5" height="130.5" rx="6" class="slot"/>
+  <text x="459" y="166" text-anchor="middle" class="mono mute" font-size="12">+ your note here</text>
+  <rect x="612.75" y="96.75" width="256.5" height="130.5" rx="6" class="slot"/>
+  <rect x="894.75" y="96.75" width="256.5" height="130.5" rx="6" class="slot"/>
+</svg>

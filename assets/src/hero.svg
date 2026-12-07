@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Arin Paliwal</title>
+  <desc id="desc">A whiteboard canvas with the name Arin Paliwal selected, sticky notes reading less but better, and live cursors.</desc>
+  <style>
+    svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff}
+    @media (prefers-color-scheme:dark){svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10;--tape:#e9e9ee}}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+    .bg{fill:var(--bg);stroke:var(--line)}
+    .dot{fill:var(--dot)}
+    .ink{fill:var(--ink)}
+    .mute{fill:var(--mute)}
+    .on{fill:var(--on)}
+    .accent{fill:var(--accent)}
+    .panel{fill:var(--panel);stroke:var(--line)}
+    .sel{fill:none;stroke:var(--accent);stroke-width:1.5}
+    .handle{fill:var(--panel);stroke:var(--accent);stroke-width:1.5}
+    .pen{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .icon{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .note{fill:#151515}
+    .fold{fill:#000;opacity:.14}
+    .tape{fill:var(--tape);opacity:.62;stroke:#151515;stroke-opacity:.1}
+    .draw{stroke-dasharray:120;stroke-dashoffset:120;animation:draw 1.2s .4s ease-out forwards}
+    .c1{animation:c1 8s ease-in-out infinite}
+    .c2{animation:c2 11s ease-in-out infinite}
+    .tw{transform-box:fill-box;transform-origin:center;animation:tw 3.2s ease-in-out infinite}
+    .tw2{animation-delay:1.1s}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes c1{0%,100%{transform:translate(940px,310px)}30%{transform:translate(956px,322px)}60%{transform:translate(946px,316px)}}
+    @keyframes c2{0%,100%{transform:translate(318px,412px)}40%{transform:translate(372px,424px)}70%{transform:translate(338px,432px)}}
+    @keyframes tw{0%,100%{transform:scale(1) rotate(0deg);opacity:1}50%{transform:scale(.6) rotate(45deg);opacity:.55}}
+    @media (prefers-reduced-motion:reduce){.draw,.c1,.c2,.tw{animation:none}.draw{stroke-dashoffset:0}}
+  </style>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" class="dot"/>
+    </pattern>
+    <clipPath id="board">
+      <rect x="1" y="1" width="1198" height="538" rx="28"/>
+    </clipPath>
+    <filter id="float" x="-20%" y="-60%" width="140%" height="240%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000" flood-opacity=".08"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".1"/>
+    </filter>
+    <filter id="stick" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1" flood-color="#000" flood-opacity=".12"/>
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000" flood-opacity=".16"/>
+    </filter>
+    <filter id="cursor" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000" flood-opacity=".22"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="538" rx="28" class="bg"/>
+  <rect x="1" y="1" width="1198" height="538" fill="url(#dots)" clip-path="url(#board)"/>
+
+  <g transform="translate(24,24)">
+    <rect width="264" height="36" rx="10" class="panel"/>
+    <rect x="12" y="10" width="7" height="7" rx="2" fill="#ffd84d"/>
+    <rect x="21" y="10" width="7" height="7" rx="2" fill="#ff9fd0"/>
+    <rect x="12" y="19" width="7" height="7" rx="2" fill="#c8f04a"/>
+    <rect x="21" y="19" width="7" height="7" rx="2" class="accent"/>
+    <text x="40" y="22.500" class="mono" font-size="13"><tspan class="mute">arin-paliwal / </tspan><tspan class="ink" font-weight="600">readme.board</tspan></text>
+  </g>
+
+  <g>
+    <circle cx="1036" cy="42" r="16" class="accent" stroke="var(--bg)" stroke-width="2.5"/>
+    <text x="1035" y="46" text-anchor="middle" class="sans on" font-size="11" font-weight="700">AP</text>
+    <circle cx="1064" cy="42" r="16" fill="#ff9fd0" stroke="var(--bg)" stroke-width="2.5"/>
+    <text x="1064" y="45.500" text-anchor="middle" class="sans note" font-size="10" font-weight="700">you</text>
+    <rect x="1096" y="24" width="80" height="36" rx="10" class="ink"/>
+    <text x="1136" y="46.500" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="var(--bg)">Share</text>
+  </g>
+
+  <g transform="translate(968,104) rotate(4)">
+    <g filter="url(#stick)">
+      <path d="M0 0H160V140L140 160H0Z" fill="#ff9fd0"/>
+      <path d="M160 140L140 160V140Z" class="fold"/>
+    </g>
+    <rect x="50" y="-10" width="60" height="20" rx="2" class="tape" transform="rotate(-3 80 0)"/>
+    <text class="sans note" font-size="19" font-weight="800" letter-spacing="-.3">
+      <tspan x="20" y="62">the last 5%</tspan>
+      <tspan x="20" y="87">is the whole</tspan>
+      <tspan x="20" y="112">thing.</tspan>
+    </text>
+    <text x="20" y="140" class="mono note" font-size="11" opacity=".5">note to self</text>
+  </g>
+
+  <g transform="translate(72,292) rotate(-5)">
+    <g filter="url(#stick)">
+      <path d="M0 0H160V140L140 160H0Z" fill="#ffd84d"/>
+      <path d="M160 140L140 160V140Z" class="fold"/>
+    </g>
+    <rect x="50" y="-10" width="60" height="20" rx="2" class="tape" transform="rotate(3 80 0)"/>
+    <text class="sans note" font-size="25" font-weight="800" letter-spacing="-.5">
+      <tspan x="20" y="72">less,</tspan>
+      <tspan x="20" y="102">but better.</tspan>
+    </text>
+    <text x="20" y="140" class="mono note" font-size="11" opacity=".5">values</text>
+  </g>
+
+  <path class="pen draw" d="M186 268C188 238 210 224 246 226"/>
+  <path class="pen draw" d="M237.500 219.700L246 226L236.300 231.200"/>
+
+  <rect x="262" y="168" width="676" height="140" class="sel"/>
+  <text x="262" y="159" class="mono accent" font-size="11" font-weight="600">H1 / Name</text>
+  <text x="600" y="278" text-anchor="middle" class="sans ink" font-size="116" font-weight="800" letter-spacing="-4.5">Arin Paliwal</text>
+  <rect x="258" y="164" width="8" height="8" rx="1.5" class="handle"/>
+  <rect x="934" y="164" width="8" height="8" rx="1.5" class="handle"/>
+  <rect x="258" y="304" width="8" height="8" rx="1.5" class="handle"/>
+  <rect x="934" y="304" width="8" height="8" rx="1.5" class="handle"/>
+  <rect x="562" y="316" width="76" height="20" rx="5" class="accent"/>
+  <text x="600" y="330" text-anchor="middle" class="mono on" font-size="11" font-weight="600">676 × 140</text>
+
+  <text x="600" y="384" text-anchor="middle" class="sans mute" font-size="23" font-weight="500">software engineer · design engineer at heart</text>
+
+  <g transform="rotate(-1.5 600 422)">
+    <rect x="488" y="404" width="224" height="36" rx="8" fill="#c8f04a"/>
+    <text x="600" y="427" text-anchor="middle" class="mono note" font-size="15" font-weight="600">typescript, obviously</text>
+  </g>
+
+  <path class="accent tw" d="M1072 316C1073.500 325 1075 326.500 1084 328C1075 329.500 1073.500 331 1072 340C1070.500 331 1069 329.500 1060 328C1069 326.500 1070.500 325 1072 316Z"/>
+  <path class="tw tw2" fill="#ff9fd0" d="M1100 348C1101 354 1102 355 1108 356C1102 357 1101 358 1100 364C1099 358 1098 357 1092 356C1098 355 1099 354 1100 348Z"/>
+  <path class="tw tw2" fill="#ffd84d" d="M212 140C213.500 149 215 150.500 224 152C215 153.500 213.500 155 212 164C210.500 155 209 153.500 200 152C209 150.500 210.500 149 212 140Z"/>
+
+  <g class="c2" transform="translate(318,412)" filter="url(#cursor)">
+    <path d="M1 1V17.500L5.600 13.400H12.600Z" fill="#ff9fd0" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M14 15H47a12 12 0 0 1 0 24H23a12 12 0 0 1-12-12V18a3 3 0 0 1 3-3Z" fill="#ff9fd0"/>
+    <text x="35" y="31.500" text-anchor="middle" class="sans note" font-size="12" font-weight="700">you</text>
+  </g>
+
+  <g class="c1" transform="translate(940,310)" filter="url(#cursor)">
+    <path d="M1 1V17.500L5.600 13.400H12.600Z" class="accent" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M14 15H51a12 12 0 0 1 0 24H23a12 12 0 0 1-12-12V18a3 3 0 0 1 3-3Z" class="accent"/>
+    <text x="37" y="31.500" text-anchor="middle" class="sans on" font-size="12" font-weight="700">arin</text>
+  </g>
+
+  <g transform="translate(436,468)">
+    <rect width="328" height="48" rx="14" class="panel" filter="url(#float)"/>
+    <rect x="6" y="6" width="36" height="36" rx="9" class="accent"/>
+    <path transform="translate(18,16)" class="on" d="M0 0V15.500L4.400 11.600H10.800Z"/>
+    <path transform="translate(64,24)" class="icon" d="M-7 -3.500H7M-7 3.500H7M-3.500 -7V7M3.500 -7V7"/>
+    <path transform="translate(104,24)" class="icon" d="M-7 7L-6 2.500L3.500 -7L7 -3.500L-2.500 6ZM1 -4.500L4.500 -1"/>
+    <path transform="translate(144,24)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round" fill="#ffd84d" d="M-7 -7H7V2L2 7H-7Z"/>
+    <path transform="translate(144,24)" class="icon" d="M7 2H2V7"/>
+    <circle cx="184" cy="24" r="7" class="icon"/>
+    <path transform="translate(224,24)" class="icon" stroke-width="1.8" d="M-6 -6.500H6M0 -6.500V7"/>
+    <path transform="translate(264,24)" class="icon" d="M-6.500 6.500L6.500 -6.500M0 -6.500H6.500V0"/>
+    <path transform="translate(304,24)" class="icon" d="M-7 -6.500H7V4H-1L-4.500 7.500V4H-7Z"/>
+    <path d="M48 14V34" stroke="var(--line)" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(24,480)">
+    <rect width="160" height="36" rx="10" class="panel"/>
+    <text x="80" y="22.500" text-anchor="middle" class="mono mute" font-size="12">scroll to explore ↓</text>
+  </g>
+
+  <g transform="translate(1084,480)">
+    <rect width="92" height="36" rx="10" class="panel"/>
+    <text x="46" y="22.500" text-anchor="middle" class="mono mute" font-size="12">−  100%  +</text>
+  </g>
+</svg>

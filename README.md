@@ -1,110 +1,145 @@
-<!--
-  ────────────────────────────────────────────────────────────
-  arin-paliwal · profile readme
-  every visual is a hand-crafted animated svg with geist embedded
-  ────────────────────────────────────────────────────────────
--->
-
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-dark.svg" alt="Arin Paliwal — Software Engineer" width="100%">
-  </picture>
-</div>
 
-<div align="center">
-  <img src="assets/ticker.svg" alt="" width="100%">
-</div>
+<img src="assets/hero-light.svg#gh-light-mode-only" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
+<img src="assets/hero-dark.svg#gh-dark-mode-only" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
 
-<div align="center">
-  <img src="assets/section-about.svg" alt="01 · About" width="100%">
-</div>
+<br>
+<br>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-    <img src="assets/about-dark.svg" alt="About Arin" width="100%">
-  </picture>
-</div>
+<a href="https://arinpaliwal.vercel.app"><kbd>&nbsp;&nbsp;portfolio&nbsp;↗&nbsp;&nbsp;</kbd></a>&nbsp;
+<a href="https://linkedin.com/in/arinpaliwal"><kbd>&nbsp;&nbsp;linkedin&nbsp;↗&nbsp;&nbsp;</kbd></a>&nbsp;
+<a href="https://twitter.com/arin_paliwal"><kbd>&nbsp;&nbsp;x / twitter&nbsp;↗&nbsp;&nbsp;</kbd></a>&nbsp;
+<a href="mailto:paliwalarin09@gmail.com"><kbd>&nbsp;&nbsp;email&nbsp;↗&nbsp;&nbsp;</kbd></a>
 
-<div align="center">
-  <img src="assets/section-toolbox.svg" alt="02 · Toolbox" width="100%">
-</div>
+<br>
+<br>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/toolbox-light.svg">
-    <img src="assets/toolbox-dark.svg" alt="Toolbox" width="100%">
-  </picture>
-</div>
+<img src="assets/about-light.svg#gh-light-mode-only" width="100%" alt="About. I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.">
+<img src="assets/about-dark.svg#gh-dark-mode-only" width="100%" alt="About. I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.">
 
-<div align="center">
-  <img src="assets/section-numbers.svg" alt="03 · By the numbers" width="100%">
-</div>
+<br>
+<br>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-    <img src="assets/stats-dark.svg" alt="GitHub and coding stats" width="100%">
-  </picture>
+<img src="assets/toolbox-light.svg#gh-light-mode-only" width="100%" alt="Toolbox. TypeScript, JavaScript, Python, SQL, React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion, Node.js, Express, Django, Flask, PostgreSQL, MongoDB, Supabase, Figma, Git, pnpm, Vite, Vercel, Postman.">
+<img src="assets/toolbox-dark.svg#gh-dark-mode-only" width="100%" alt="Toolbox. TypeScript, JavaScript, Python, SQL, React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion, Node.js, Express, Django, Flask, PostgreSQL, MongoDB, Supabase, Figma, Git, pnpm, Vite, Vercel, Postman.">
+
+<br>
+<br>
+
+<img src="assets/stats-light.svg#gh-light-mode-only" width="100%" alt="By the numbers. Contributions, hours coded, pull requests, public repos and languages. Refreshed every 6 hours.">
+<img src="assets/stats-dark.svg#gh-dark-mode-only" width="100%" alt="By the numbers. Contributions, hours coded, pull requests, public repos and languages. Refreshed every 6 hours.">
+
+<br>
+<br>
+
+<img src="assets/heatmap-light.svg#gh-light-mode-only" width="100%" alt="A year on the board. Daily contributions over the last 12 months. Refreshed every 6 hours.">
+<img src="assets/heatmap-dark.svg#gh-dark-mode-only" width="100%" alt="A year on the board. Daily contributions over the last 12 months. Refreshed every 6 hours.">
+
+<br>
+<br>
+
+<img src="assets/process-light.svg#gh-light-mode-only" width="100%" alt="How I ship. Idea, prototype fast, check if it feels right, obsess over the last 5%, ship, listen and learn, repeat.">
+<img src="assets/process-dark.svg#gh-dark-mode-only" width="100%" alt="How I ship. Idea, prototype fast, check if it feels right, obsess over the last 5%, ship, listen and learn, repeat.">
+
 </div>
 
 <br>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-    <img src="assets/activity-dark.svg" alt="Recent activity" width="100%">
-  </picture>
-</div>
+<samp>06 / recent shipments</samp>
+
+<!--ACTIVITY:START-->
+| when | what |
+| :-- | :-- |
+| `quiet` | nothing shipped publicly in the last few days |
+<!--ACTIVITY:END-->
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arin-paliwal/arin-paliwal/output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arin-paliwal/arin-paliwal/output/pacman-contribution-graph.svg">
-    <img src="https://raw.githubusercontent.com/arin-paliwal/arin-paliwal/output/pacman-contribution-graph-dark.svg" alt="Pac-Man eating my contributions" width="100%">
-  </picture>
-</div>
 
-<div align="center">
-  <img src="assets/section-connect.svg" alt="04 · Connect" width="100%">
-</div>
+<a href="https://github.com/arin-paliwal/arin-paliwal/issues/new?title=sticky%3A%20&body=Write%20your%20note%20in%20the%20title%20after%20%22sticky%3A%22.%20Keep%20it%20under%2060%20characters%2C%20then%20submit.%20It%20gets%20pinned%20to%20the%20wall%20in%20a%20few%20minutes.">
+<img src="assets/wall-light.svg#gh-light-mode-only" width="100%" alt="The wall. Sticky notes left by visitors. Click to leave yours.">
+<img src="assets/wall-dark.svg#gh-dark-mode-only" width="100%" alt="The wall. Sticky notes left by visitors. Click to leave yours.">
+</a>
 
-<div align="center">
-  <a href="https://arinpaliwal.vercel.app"><img src="assets/btn-portfolio.svg" alt="Portfolio"></a>&#160;&#160;
-  <a href="https://linkedin.com/in/arinpaliwal"><img src="assets/btn-linkedin.svg" alt="LinkedIn"></a>&#160;&#160;
-  <a href="https://twitter.com/arin_paliwal"><img src="assets/btn-twitter.svg" alt="X / Twitter"></a>&#160;&#160;
-  <a href="mailto:paliwalarin09@gmail.com"><img src="assets/btn-email.svg" alt="Email"></a>
+<br>
+<br>
+
+<a href="https://github.com/arin-paliwal/arin-paliwal/issues/new?title=sticky%3A%20&body=Write%20your%20note%20in%20the%20title%20after%20%22sticky%3A%22.%20Keep%20it%20under%2060%20characters%2C%20then%20submit.%20It%20gets%20pinned%20to%20the%20wall%20in%20a%20few%20minutes."><kbd>&nbsp;&nbsp;leave a sticky&nbsp;↗&nbsp;&nbsp;</kbd></a>
+
 </div>
 
 <br>
 
-<!--
-  SPOTIFY NOW PLAYING — one-time setup:
-  1. Open https://spotify-github-profile.kittinanx.com and log in with Spotify.
-  2. Copy the generated image URL (it contains your uid).
-  3. Replace SPOTIFY_UID below and delete this comment block's markers.
+<samp>08 / off the board</samp>
 
-<div align="center">
-  <a href="https://open.spotify.com">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=SPOTIFY_UID&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0a0a0a&interchange=true&bar_color_cover=true" alt="Now playing on Spotify">
-  </a>
-</div>
--->
+<details>
+<summary><samp>a life, in git</samp></summary>
+<br>
+
+```mermaid
+%%{init: {'theme':'neutral','gitGraph':{'mainBranchName':'life'}}}%%
+gitGraph
+    commit id: "hello, world"
+    commit id: "fell for the web"
+    branch craft
+    checkout craft
+    commit id: "learned to see the details"
+    commit id: "typescript, obviously"
+    checkout life
+    merge craft id: "shipped it"
+    commit id: "still shipping" type: HIGHLIGHT
+```
+
+</details>
+
+<details>
+<summary><samp>where in the world</samp></summary>
+<br>
+
+```geojson
+{
+  "type": "Feature",
+  "properties": { "name": "somewhere in India · IST (UTC+05:30)" },
+  "geometry": { "type": "Point", "coordinates": [78.9629, 20.5937] }
+}
+```
+
+</details>
+
+<details>
+<summary><samp>the formula</samp></summary>
+<br>
+
+$$
+\text{great} \;=\; \text{good} \;+\; \sum_{i=1}^{n} \text{detail}_i \qquad \text{where } n \text{ is always larger than you think}
+$$
+
+</details>
+
+<br>
+
+> [!NOTE]
+> Ideas get better in company. If you're building something interesting, say hello.
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-    <img src="assets/footer-dark.svg" alt="Let's build something enduring." width="100%">
-  </picture>
+
+<sub><samp>less, but better &nbsp;·&nbsp; designed &amp; built by arin &nbsp;·&nbsp; hand drawn in svg, no templates were harmed</samp></sub>
+
+<br>
+
+<!--SYNC:START-->
+<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync 2026-12-07 10:25 UTC</samp></sub>
+<!--SYNC:END-->
+
+<br>
+
+<sub><samp>boards follow your github theme &nbsp;·&nbsp; <a href="https://github.com/settings/appearance">switch light, dark or system ↗</a></samp></sub>
+
 </div>
+
+<!--META:hours=1,876-->
+<!--META:langs=JavaScript:42.71:813,TypeScript:37.96:722,Python:8.58:163,HTML:1.77:33-->
+<!--META:synced=2026-12-07 10:25 UTC-->

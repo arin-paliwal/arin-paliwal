@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: readme-writes
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -19,21 +23,16 @@ jobs:
         with:
           node-version: 20
 
-      - name: Update stats card
-        run: node scripts/update-stats.mjs
+      - name: Update README data blocks
+        run: node scripts/update-readme.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-
-      - name: Update activity card
-        run: node scripts/update-activity.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats-dark.svg assets/stats-light.svg assets/activity-dark.svg assets/activity-light.svg
+          git add README.md assets/stats-light.svg assets/stats-dark.svg assets/heatmap-light.svg assets/heatmap-dark.svg
           git diff --cached --quiet || git commit -m "chore: refresh profile data"
           git push
