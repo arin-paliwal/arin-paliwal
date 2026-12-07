@@ -8,8 +8,8 @@ const ROOT_SIZE = /^<svg([^>]*?) viewBox="([-\d.]+) ([-\d.]+) ([\d.]+) ([\d.]+)"
 
 const round = (n) => Math.round(n * 100) / 100;
 
-export const toLight = (svg) => svg.replace(DARK_RULE, "");
-export const toDark = (svg) => svg.replace(DARK_RULE, "$1");
+const toLight = (svg) => svg.replace(DARK_RULE, "");
+const toDark = (svg) => svg.replace(DARK_RULE, "$1");
 
 function withBottomGap(name, svg) {
   const match = svg.match(ROOT_SIZE);

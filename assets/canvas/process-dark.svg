@@ -8,7 +8,6 @@
     .mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
     .bg{fill:var(--bg);stroke:var(--line)}
     .dot{fill:var(--dot)}
-    .ink{fill:var(--ink)}
     .mute{fill:var(--mute)}
     .accent{fill:var(--accent)}
     .node{fill:var(--panel);stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}

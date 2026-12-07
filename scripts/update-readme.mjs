@@ -89,7 +89,5 @@ const stats = [
 writeThemed("stats", renderStatsBoard({ stats, labels, values, languages, synced }));
 writeThemed("heatmap", renderHeatmapBoard({ calendar }));
 
-setMeta("synced", synced);
-
 writeFileSync(README, readme);
 console.log("readme updated", { contrib, prs, hours, months: months.length, languages: languages?.length ?? "kept" });
