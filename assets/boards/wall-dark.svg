@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-labelledby="title desc">
   <title id="title">The wall</title>
-  <desc id="desc">Notes left by visitors. arin-paliwal: be the first to leave a note.</desc>
+  <desc id="desc">Notes left by visitors. arin-paliwal: Good Bro, Keep it up</desc>
   <style>
     svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff}
     svg{--bg:#0e0e10;--dot:#2c2c31;--ink:#f3f2ee;--mute:#8e8d94;--line:#27272c;--panel:#17171a;--accent:#8f87ff;--on:#0e0e10;--tape:#e9e9ee}
@@ -45,7 +45,7 @@
         <path d="M306 208L286 228V208Z" class="fold"/>
       </g>
       <rect x="147" y="86" width="60" height="20" rx="2" class="tape" transform="rotate(2.4 177 96)"/>
-      <text class="sans words"><tspan x="68" y="146">be the first to leave</tspan><tspan x="68" y="168">a note.</tspan></text>
+      <text class="sans words"><tspan x="68" y="146">Good Bro, Keep it up</tspan></text>
       <text x="68" y="214" class="mono by">@arin-paliwal</text>
     </g>
   </g>
