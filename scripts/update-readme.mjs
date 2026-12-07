@@ -13,12 +13,6 @@ const IGNORED_LANGS = new Set(["Other", "YAML", "JSON", "TOML", "Markdown", "Tex
 let readme = readFileSync(README, "utf8");
 const ghHeaders = { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, "Content-Type": "application/json" };
 
-function setBlock(name, content) {
-  const re = new RegExp(`(<!--${name}:START-->)[\\s\\S]*?(<!--${name}:END-->)`);
-  if (!re.test(readme)) throw new Error(`missing block ${name}`);
-  readme = readme.replace(re, `$1\n${content}\n$2`);
-}
-
 function setMeta(key, value) {
   readme = readme.replace(new RegExp(`<!--META:${key}=[^>]*-->`), `<!--META:${key}=${value}-->`);
 }
