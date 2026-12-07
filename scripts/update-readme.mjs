@@ -95,47 +95,8 @@ const stats = [
 writeThemed("stats", renderStatsBoard({ stats, labels, values, languages, synced }));
 writeThemed("heatmap", renderHeatmapBoard({ calendar }));
 
-const events = await fetch(`https://api.github.com/users/${LOGIN}/events/public?per_page=100`, { headers: ghHeaders }).then((r) => r.json());
-const ago = (iso) => {
-  const mins = Math.max(1, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
-  if (mins < 60) return `${mins}m ago`;
-  const hrs = Math.round(mins / 60);
-  if (hrs < 48) return `${hrs}h ago`;
-  return `${Math.round(hrs / 24)}d ago`;
-};
-const items = [];
-for (const e of Array.isArray(events) ? events : []) {
-  if (items.length >= 6) break;
-  const repo = (e.repo?.name ?? "").replace(`${LOGIN}/`, "");
-  const link = `[\`${repo}\`](https://github.com/${e.repo?.name})`;
-  let text = null;
-  if (e.type === "PushEvent") {
-    const n = e.payload.commits?.length ?? e.payload.size ?? 0;
-    text = n > 0 ? `pushed ${n} commit${n === 1 ? "" : "s"} to ${link}` : `pushed to ${link}`;
-  } else if (e.type === "PullRequestEvent" && ["opened", "closed"].includes(e.payload.action)) {
-    const verb = e.payload.action === "opened" ? "opened" : e.payload.pull_request?.merged ? "merged" : "closed";
-    text = `${verb} a pull request in ${link}`;
-  } else if (e.type === "CreateEvent" && e.payload.ref_type === "repository") {
-    text = `created a new repo ${link}`;
-  } else if (e.type === "WatchEvent") {
-    text = `starred ${link}`;
-  } else if (e.type === "ReleaseEvent" && e.payload.action === "published") {
-    text = `published a release in ${link}`;
-  } else if (e.type === "IssuesEvent" && e.payload.action === "opened") {
-    text = `opened an issue in ${link}`;
-  }
-  if (!text || (items.length && items[items.length - 1].text === text)) continue;
-  items.push({ when: ago(e.created_at), text });
-}
-if (items.length === 0) items.push({ when: "quiet", text: "nothing shipped publicly in the last few days" });
-
-const activityBlock =
-  "| when | what |\n| :-- | :-- |\n" +
-  items.map((i) => `| \`${i.when}\` | ${i.text} |`).join("\n");
-setBlock("ACTIVITY", activityBlock);
-
 setMeta("synced", synced);
 setBlock("SYNC", `<sub><samp>live data, refreshed every 6 hours &nbsp;·&nbsp; last sync ${synced}</samp></sub>`);
 
 writeFileSync(README, readme);
-console.log("readme updated", { contrib, prs, hours, months: months.length, activity: items.length, languages: languages?.length ?? "kept" });
+console.log("readme updated", { contrib, prs, hours, months: months.length, languages: languages?.length ?? "kept" });

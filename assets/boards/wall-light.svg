@@ -36,7 +36,7 @@
   <rect x="1" y="1" width="1198" height="274" rx="28" class="bg"/>
   <rect x="1" y="1" width="1198" height="274" fill="url(#dots)" clip-path="url(#board)"/>
   <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
-  <text x="66" y="57" class="mono mute" font-size="13">07 / the wall</text>
+  <text x="66" y="57" class="mono mute" font-size="13">06 / the wall</text>
   <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">1 note pinned · click to leave yours</text>
   <g transform="rotate(-1.2 177 162)">
     <g class="sway" style="animation-delay:0s">

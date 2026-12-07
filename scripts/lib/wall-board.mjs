@@ -92,7 +92,7 @@ export function renderWallBoard({ notes }) {
     height: 96 + rows * HEIGHT + (rows - 1) * GAP + 48,
     title: "The wall",
     desc: `Notes left by visitors. ${pinned.map((note) => `${note.user}: ${note.text}`).join(". ")}`,
-    label: "07 / the wall",
+    label: "06 / the wall",
     style: STYLE,
     defs: DEFS,
     right: `  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="13">${count}</text>`,
