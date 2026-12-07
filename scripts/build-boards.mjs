@@ -10,5 +10,5 @@ const sources = readdirSync(SOURCE_DIR).filter((file) => file.endsWith(".svg"));
 for (const file of sources) {
   writeThemed(file.replace(/\.svg$/, ""), readFileSync(`${SOURCE_DIR}/${file}`, "utf8"));
 }
-writeThemed("wall", renderWallBoard({ notes: WALL_NOTES }));
-console.log("boards built", [...sources, "wall"]);
+writeThemed("notes", renderWallBoard({ notes: WALL_NOTES }));
+console.log("boards built", [...sources, "notes"]);

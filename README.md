@@ -1,37 +1,55 @@
 <div align="center">
 
-<img src="assets/boards/hero-light.svg#gh-light-mode-only" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
-<img src="assets/boards/hero-dark.svg#gh-dark-mode-only" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/hero-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/hero-light.svg">
+<img src="assets/boards/hero-light.svg" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
+</picture>
 
 <br>
 <br>
 
-<img src="assets/boards/about-light.svg#gh-light-mode-only" width="100%" alt="About. I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.">
-<img src="assets/boards/about-dark.svg#gh-dark-mode-only" width="100%" alt="About. I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/about-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/about-light.svg">
+<img src="assets/boards/about-light.svg" width="100%" alt="About. I obsess over the last 5%. Now: frontend platforms at Simpplr. Building: web products, SDKs and dev tools. Learning: AI agents and design engineering. Values: less, but better.">
+</picture>
 
 <br>
 <br>
 
-<img src="assets/boards/toolbox-light.svg#gh-light-mode-only" width="100%" alt="Toolbox. TypeScript, JavaScript, Python, SQL, React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion, Node.js, Express, Django, Flask, PostgreSQL, MongoDB, Supabase, Figma, Git, pnpm, Vite, Vercel, Postman.">
-<img src="assets/boards/toolbox-dark.svg#gh-dark-mode-only" width="100%" alt="Toolbox. TypeScript, JavaScript, Python, SQL, React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion, Node.js, Express, Django, Flask, PostgreSQL, MongoDB, Supabase, Figma, Git, pnpm, Vite, Vercel, Postman.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/toolbox-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/toolbox-light.svg">
+<img src="assets/boards/toolbox-light.svg" width="100%" alt="Toolbox. TypeScript, JavaScript, Python, SQL, React, Next.js, Redux, Zustand, Tailwind CSS, Framer Motion, Node.js, Express, Django, Flask, PostgreSQL, MongoDB, Supabase, Figma, Git, pnpm, Vite, Vercel, Postman.">
+</picture>
 
 <br>
 <br>
 
-<img src="assets/boards/stats-light.svg#gh-light-mode-only" width="100%" alt="By the numbers. Contributions, hours coded, pull requests, public repos and languages. Refreshed every 6 hours.">
-<img src="assets/boards/stats-dark.svg#gh-dark-mode-only" width="100%" alt="By the numbers. Contributions, hours coded, pull requests, public repos and languages. Refreshed every 6 hours.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/stats-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/stats-light.svg">
+<img src="assets/boards/stats-light.svg" width="100%" alt="By the numbers. Contributions, hours coded, pull requests, public repos and languages. Refreshed every 6 hours.">
+</picture>
 
 <br>
 <br>
 
-<img src="assets/boards/heatmap-light.svg#gh-light-mode-only" width="100%" alt="A year on the board. Daily contributions over the last 12 months. Refreshed every 6 hours.">
-<img src="assets/boards/heatmap-dark.svg#gh-dark-mode-only" width="100%" alt="A year on the board. Daily contributions over the last 12 months. Refreshed every 6 hours.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/heatmap-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/heatmap-light.svg">
+<img src="assets/boards/heatmap-light.svg" width="100%" alt="A year on the board. Daily contributions over the last 12 months. Refreshed every 6 hours.">
+</picture>
 
 <br>
 <br>
 
-<img src="assets/boards/process-light.svg#gh-light-mode-only" width="100%" alt="How I ship. Idea, prototype fast, check if it feels right, obsess over the last 5%, ship, listen and learn, repeat.">
-<img src="assets/boards/process-dark.svg#gh-dark-mode-only" width="100%" alt="How I ship. Idea, prototype fast, check if it feels right, obsess over the last 5%, ship, listen and learn, repeat.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/process-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/process-light.svg">
+<img src="assets/boards/process-light.svg" width="100%" alt="How I ship. Idea, prototype fast, check if it feels right, obsess over the last 5%, ship, listen and learn, repeat.">
+</picture>
 
 </div>
 
@@ -39,13 +57,16 @@
 
 <div align="center">
 
-<img src="assets/boards/wall-light.svg#gh-light-mode-only" width="100%" alt="Sticky notes. Full stack engineer, end to end. I make the web feel expensive. Details people never notice but always feel. Open to work and projects.">
-<img src="assets/boards/wall-dark.svg#gh-dark-mode-only" width="100%" alt="Sticky notes. Full stack engineer, end to end. I make the web feel expensive. Details people never notice but always feel. Open to work and projects.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/boards/notes-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/boards/notes-light.svg">
+<img src="assets/boards/notes-light.svg" width="100%" alt="Sticky notes. Full stack engineer, end to end. I make the web feel expensive. Details people never notice but always feel. Open to work and projects.">
+</picture>
 
 <br>
 <br>
 
-<sub><samp><a href="https://arinpaliwal.vercel.app">portfolio ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/arinpaliwal">linkedin ↗</a> &nbsp;·&nbsp; <a href="https://twitter.com/arin_paliwal">x / twitter ↗</a> &nbsp;·&nbsp; <a href="mailto:paliwalarin09@gmail.com">email ↗</a></samp></sub>
+<sub><samp><a href="https://arinpaliwal.in">portfolio ↗</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/arinpaliwal">linkedin ↗</a> &nbsp;·&nbsp; <a href="https://twitter.com/arin_paliwal">x / twitter ↗</a> &nbsp;·&nbsp; <a href="mailto:paliwalarin09@gmail.com">email ↗</a></samp></sub>
 
 <br>
 
