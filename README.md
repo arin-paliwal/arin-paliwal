@@ -58,8 +58,11 @@
 <div align="center">
 
 <a href="https://github.com/arin-paliwal/arin-paliwal/issues/new?title=sticky%3A%20&body=Write%20your%20note%20in%20the%20title%20after%20%22sticky%3A%22.%20Keep%20it%20under%2060%20characters%2C%20then%20submit.%20It%20gets%20pinned%20to%20the%20wall%20in%20a%20few%20minutes.">
-<img src="assets/wall-light.svg#gh-light-mode-only" width="100%" alt="The wall. Sticky notes left by visitors. Click to leave yours.">
-<img src="assets/wall-dark.svg#gh-dark-mode-only" width="100%" alt="The wall. Sticky notes left by visitors. Click to leave yours.">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="assets/wall-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/wall-light.svg">
+<img src="assets/wall-light.svg" width="100%" alt="The wall. Sticky notes left by visitors. Click to leave yours.">
+</picture>
 </a>
 
 <br>
