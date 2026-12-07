@@ -5,16 +5,11 @@
 <source media="(prefers-color-scheme: light)" srcset="assets/boards/hero-light.svg">
 <img src="assets/boards/hero-light.svg" width="100%" alt="Arin Paliwal. Software engineer, design engineer at heart. TypeScript, obviously.">
 </picture>
-
 <br>
 <br>
-
-<a href="https://arinpaliwal.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-portfolio-light.svg"><img src="assets/boards/link-portfolio-light.svg" width="49.5%" alt="Portfolio. arinpaliwal.in"></picture></a>
-<a href="https://linkedin.com/in/arinpaliwal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-linkedin-light.svg"><img src="assets/boards/link-linkedin-light.svg" width="49.5%" alt="LinkedIn. in/arinpaliwal"></picture></a>
-
+<a href="https://arinpaliwal.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-portfolio-light.svg"><img src="assets/boards/link-portfolio-light.svg" width="50%" alt="Portfolio. arinpaliwal.in"></picture></a><a href="https://linkedin.com/in/arinpaliwal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/boards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/boards/link-linkedin-light.svg"><img src="assets/boards/link-linkedin-light.svg" width="50%" alt="LinkedIn. in/arinpaliwal"></picture></a>
 <br>
 <br>
-
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/boards/about-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="assets/boards/about-light.svg">
