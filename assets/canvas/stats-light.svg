@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 482.7" width="1200" height="482.7" role="img" aria-labelledby="title desc">
   <title id="title">By the numbers</title>
-  <desc id="desc">2,627 contributions · 12 mo, 1,876+ hours coded, 19 pull requests, 38 public repos, 4+ years shipping.</desc>
+  <desc id="desc">2,696 contributions · 12 mo, 1,876+ hours coded, 19 pull requests, 38 public repos, 4+ years shipping.</desc>
   <style>
     svg{--bg:#fbfaf6;--dot:#d8d5cc;--ink:#151515;--mute:#7a776f;--line:#e3e0d7;--panel:#ffffff;--accent:#5a4ff3;--on:#ffffff;--tape:#ffffff;--h1:#e2dcfd;--h2:#c4b9fb;--h3:#978af6;--h4:#5a4ff3}
     
@@ -36,8 +36,8 @@
   <rect x="48" y="48" width="9" height="9" rx="2.5" class="accent"/>
   <text x="66" y="57" class="mono mute" font-size="13">03 / by the numbers</text>
   <circle cx="943" cy="53" r="4" class="live"/>
-  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="12">synced 2026-12-21 06:01 UTC</text>
-  <text x="48" y="130" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1.4">2,627</text>
+  <text x="1152" y="57" text-anchor="end" class="mono mute" font-size="12">synced 2026-12-21 15:56 UTC</text>
+  <text x="48" y="130" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1.4">2,696</text>
   <text x="48" y="156" class="mono mute" font-size="12">contributions · 12 mo</text>
   <text x="269" y="130" class="sans ink" font-size="40" font-weight="800" letter-spacing="-1.4">1,876+</text>
   <text x="269" y="156" class="mono mute" font-size="12">hours coded</text>
@@ -49,8 +49,8 @@
   <text x="931" y="156" class="mono mute" font-size="12">years shipping</text>
   <text x="48" y="214" class="mono mute" font-size="12">contributions per month</text>
   <line x1="48" y1="388.5" x2="656" y2="388.5" class="axis"/>
-  <rect x="48" y="361" width="36" height="27" rx="6" class="bar grow" style="animation-delay:0ms"/>
-  <text x="66" y="353" text-anchor="middle" class="mono mute" font-size="11">137</text>
+  <rect x="48" y="362" width="36" height="26" rx="6" class="bar grow" style="animation-delay:0ms"/>
+  <text x="66" y="354" text-anchor="middle" class="mono mute" font-size="11">137</text>
   <text x="66" y="410" text-anchor="middle" class="mono mute" font-size="11">Jan</text>
   <rect x="100" y="358" width="36" height="30" rx="6" class="bar grow" style="animation-delay:40ms"/>
   <text x="118" y="350" text-anchor="middle" class="mono mute" font-size="11">155</text>
@@ -58,32 +58,32 @@
   <rect x="152" y="350" width="36" height="38" rx="6" class="bar grow" style="animation-delay:80ms"/>
   <text x="170" y="342" text-anchor="middle" class="mono mute" font-size="11">197</text>
   <text x="170" y="410" text-anchor="middle" class="mono mute" font-size="11">Mar</text>
-  <rect x="204" y="364" width="36" height="24" rx="6" class="bar grow" style="animation-delay:120ms"/>
-  <text x="222" y="356" text-anchor="middle" class="mono mute" font-size="11">122</text>
+  <rect x="204" y="365" width="36" height="23" rx="6" class="bar grow" style="animation-delay:120ms"/>
+  <text x="222" y="357" text-anchor="middle" class="mono mute" font-size="11">122</text>
   <text x="222" y="410" text-anchor="middle" class="mono mute" font-size="11">Apr</text>
   <rect x="256" y="374" width="36" height="14" rx="6" class="bar grow" style="animation-delay:160ms"/>
   <text x="274" y="366" text-anchor="middle" class="mono mute" font-size="11">71</text>
   <text x="274" y="410" text-anchor="middle" class="mono mute" font-size="11">May</text>
-  <rect x="308" y="379" width="36" height="9" rx="4.5" class="bar grow" style="animation-delay:200ms"/>
-  <text x="326" y="371" text-anchor="middle" class="mono mute" font-size="11">44</text>
+  <rect x="308" y="380" width="36" height="8" rx="4" class="bar grow" style="animation-delay:200ms"/>
+  <text x="326" y="372" text-anchor="middle" class="mono mute" font-size="11">44</text>
   <text x="326" y="410" text-anchor="middle" class="mono mute" font-size="11">Jun</text>
   <rect x="360" y="370" width="36" height="18" rx="6" class="bar grow" style="animation-delay:240ms"/>
-  <text x="378" y="362" text-anchor="middle" class="mono mute" font-size="11">92</text>
+  <text x="378" y="362" text-anchor="middle" class="mono mute" font-size="11">93</text>
   <text x="378" y="410" text-anchor="middle" class="mono mute" font-size="11">Jul</text>
-  <rect x="412" y="346" width="36" height="42" rx="6" class="bar grow" style="animation-delay:280ms"/>
-  <text x="430" y="338" text-anchor="middle" class="mono mute" font-size="11">219</text>
+  <rect x="412" y="341" width="36" height="47" rx="6" class="bar grow" style="animation-delay:280ms"/>
+  <text x="430" y="333" text-anchor="middle" class="mono mute" font-size="11">247</text>
   <text x="430" y="410" text-anchor="middle" class="mono mute" font-size="11">Aug</text>
-  <rect x="464" y="345" width="36" height="43" rx="6" class="bar grow" style="animation-delay:320ms"/>
-  <text x="482" y="337" text-anchor="middle" class="mono mute" font-size="11">222</text>
+  <rect x="464" y="344" width="36" height="44" rx="6" class="bar grow" style="animation-delay:320ms"/>
+  <text x="482" y="336" text-anchor="middle" class="mono mute" font-size="11">231</text>
   <text x="482" y="410" text-anchor="middle" class="mono mute" font-size="11">Sep</text>
   <rect x="516" y="286" width="36" height="102" rx="6" class="bar grow" style="animation-delay:360ms"/>
-  <text x="534" y="278" text-anchor="middle" class="mono mute" font-size="11">528</text>
+  <text x="534" y="278" text-anchor="middle" class="mono mute" font-size="11">537</text>
   <text x="534" y="410" text-anchor="middle" class="mono mute" font-size="11">Oct</text>
   <rect x="568" y="268" width="36" height="120" rx="6" class="peak grow" style="animation-delay:400ms"/>
-  <text x="586" y="260" text-anchor="middle" class="mono ink" font-size="11" font-weight="700">619</text>
+  <text x="586" y="260" text-anchor="middle" class="mono ink" font-size="11" font-weight="700">630</text>
   <text x="586" y="410" text-anchor="middle" class="mono mute" font-size="11">Nov</text>
-  <rect x="620" y="355" width="36" height="33" rx="6" class="bar grow" style="animation-delay:440ms"/>
-  <text x="638" y="347" text-anchor="middle" class="mono mute" font-size="11">170</text>
+  <rect x="620" y="354" width="36" height="34" rx="6" class="bar grow" style="animation-delay:440ms"/>
+  <text x="638" y="346" text-anchor="middle" class="mono mute" font-size="11">181</text>
   <text x="638" y="410" text-anchor="middle" class="mono mute" font-size="11">Dec</text>
   <text x="710" y="214" class="mono mute" font-size="12">where the hours go</text>
   <text x="710" y="252" class="sans ink" font-size="15" font-weight="600">JavaScript</text>
